@@ -9,7 +9,8 @@
 
 ## Кандидаты для редактора
 
-- **P1 / PREMIERE** — [Pressmare - Ferretti Yachts Infynito 100: the new range flagship moves the owner’s suite up to the upper deck](https://www.pressmare.it/en/media/press-mare/2026-11-26/ferretti-yachts-infynito-100-new-range-flagship-94386) (pressmare-media; CONTENT_CHANGED; PAGE_TITLE; scope=UNSPECIFIED; **требует проверки**)
+- **P1 / PREMIERE** — [Pressmare - SailGP: Artemis win the 2026 championship in their debut season](https://www.pressmare.it/en/media/press-mare/2026-11-29/sailgp-artemis-win-2026-championship-their-debut-season-94411) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=UNSPECIFIED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Boat Show Season 2026: A Year of New Experiences](https://fjordboats.com/us/news/boat-show-season-2026-a-year-of-new-experiences) (fjord-news; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
@@ -17,7 +18,7 @@
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
-- NEEDS_REVIEW: 0
+- NEEDS_REVIEW: 1
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
