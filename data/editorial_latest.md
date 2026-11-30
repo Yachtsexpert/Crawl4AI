@@ -9,16 +9,21 @@
 
 ## Кандидаты для редактора
 
-- **P1 / PREMIERE** — [Pressmare - SailGP: Artemis win the 2026 championship in their debut season](https://www.pressmare.it/en/media/press-mare/2026-11-29/sailgp-artemis-win-2026-championship-their-debut-season-94411) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=UNSPECIFIED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Boat Show Season 2026: A Year of New Experiences](https://fjordboats.com/us/news/boat-show-season-2026-a-year-of-new-experiences) (fjord-news; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [value of boating brands, between identity, product and global strategy](https://pressmare.it/en/media/press-mare/2026-09-01/value-nautical-brand-changing-identity-product-global-strate-92234) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [how communication is managed in an industrial group with nine brands](https://pressmare.it/en/media/press-mare/2026-10-20/beneteau-nine-brands-one-strategic-direction-communications-93597) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Aschenez Group prepares a fourth brand for Maxi Ribs](https://www.pressmare.it/en/media/press-mare/2026-11-30/aschenez-group-fourth-brand-maxi-rib-project-94426) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Benetti sells FB297, third custom yacht for the same owner](https://www.pressmare.it/en/media/press-mare/2026-11-30/benetti-fb297-80-metre-custom-yacht-sold-94423) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Guidi America puts down roots in Sanford](https://www.pressmare.it/en/media/press-mare/2026-11-30/guidi-america-puts-down-roots-in-sanford-94375) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [ISA Yachts delivers “Belita”, its new 80-metre flagship](https://www.pressmare.it/en/media/press-mare/2026-11-30/isa-custom-80m-belita-delivered-by-isa-yachts-94434) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **P3 / CORPORATE** — [Pressmare - Groupe Beneteau: the strategic role of its dealer network](https://www.pressmare.it/en/media/press-mare/2026-11-30/groupe-beneteau-dealer-network-94394) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
-- PREMIERE: 1
+- PREMIERE: 0
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
-- CORPORATE: 0
-- NEEDS_REVIEW: 1
+- CORPORATE: 1
+- NEEDS_REVIEW: 6
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
