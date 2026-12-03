@@ -9,9 +9,8 @@
 
 ## Кандидаты для редактора
 
-- **P1 / PREMIERE** — [Baglietto makes its Hong Kong Boat Show debut](https://www.pressmare.it/en/media/press-mare/2026-12-01/baglietto-at-the-hong-kong-boat-show-2026-94443) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=UNSPECIFIED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Repeat Ferretti Group client orders third Custom Line 50](https://www.pressmare.it/en/media/press-mare/2026-12-01/custom-line-50-third-unit-sold-to-repeat-client-94445) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - When AI draws up the first yacht shortlist](https://www.pressmare.it/en/media/press-mare/2026-12-01/yachts-and-ai-who-writes-the-first-shortlist-94356) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **P1 / PREMIERE** — [Pressmare - Baglietto makes its Hong Kong Boat Show debut](https://www.pressmare.it/en/media/press-mare/2026-12-01/baglietto-at-the-hong-kong-boat-show-2026-94443) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=UNSPECIFIED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Boot Düsseldorf 2027: major absences and the German market downturn](https://www.pressmare.it/en/media/press-mare/2026-12-02/boot-dusseldorf-2027-major-absences-german-market-downturn-94450) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
@@ -19,7 +18,7 @@
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
-- NEEDS_REVIEW: 2
+- NEEDS_REVIEW: 1
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
