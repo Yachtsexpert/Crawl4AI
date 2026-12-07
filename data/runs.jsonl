@@ -168,3 +168,8 @@
 {"actor_run_id": "3fdaULdXv6ZdODm6q", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-06T16:27:34+00:00", "pages": 2, "source_id": "fjord-news", "status": "SUCCEEDED"}
 {"actor_run_id": "GmXyDCT6cqbkdQWY1", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-06T16:27:34+00:00", "pages": 1, "source_id": "beneteau-news", "status": "SUCCEEDED"}
 {"actor_run_id": "fhNE0Iq4bx1Wzbw1q", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-06T16:27:34+00:00", "pages": 2, "source_id": "pressmare-media", "status": "SUCCEEDED"}
+{"actor_run_id": "XR55AdJPBhG3tZ8UN", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-07T20:51:47+00:00", "pages": 2, "source_id": "yamarin-news", "status": "SUCCEEDED"}
+{"actor_run_id": "kTYlaa9Foc7EeO8Xd", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-07T20:51:47+00:00", "pages": 1, "source_id": "axopar-news", "status": "SUCCEEDED"}
+{"actor_run_id": "QSVffssB2Ati2TZiu", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-07T20:51:47+00:00", "pages": 2, "source_id": "fjord-news", "status": "SUCCEEDED"}
+{"actor_run_id": "gjB9buJhnvFMJE4eE", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-07T20:51:47+00:00", "pages": 1, "source_id": "beneteau-news", "status": "SUCCEEDED"}
+{"actor_run_id": "b0FX0FvXIBiSKNaMA", "actor_status": "SUCCEEDED", "collection_mode": "LIVE", "observed_at_utc": "2026-12-07T20:51:47+00:00", "pages": 2, "source_id": "pressmare-media", "status": "SUCCEEDED"}
