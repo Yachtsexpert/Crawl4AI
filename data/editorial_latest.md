@@ -9,7 +9,7 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - From the America’s Cup to IMOCA: K-Challenge enters offshore racing with Charal](https://www.pressmare.it/en/media/press-mare/2026-12-04/k-challenge-enters-offshore-racing-with-charal-94507) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - Wingfoil Racing World Cup: Vaina Picot claims 2026 title, Maddalena Spanu runner-up](https://www.pressmare.it/en/media/press-mare/2026-12-06/wingfoil-racing-world-cup-picot-2026-title-spanu-runner-up-94518) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
