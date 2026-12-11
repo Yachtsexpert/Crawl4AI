@@ -2,13 +2,13 @@
   "axopar-news|https://www.axopar.com/media/newsroom": {
     "content_sha256": "32bfd441eba89abd7d04403feac7975bbee56cbe97891d63d2f953f0109e0883",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "Newsroom – Axopar Boats"
   },
   "axopar-news|https://www.axopar.com/media/newsroom/press-releases/axopar-and-brabus-marine-unveil-three-u-s-premieres-and-the-hull-of-fame-at-flibs-2026": {
     "content_sha256": "0ae3e6afadd93f9483b493e27c598c50246e23667b995e41f291ea5685157c5f",
     "first_seen_at_utc": "2026-11-05T15:36:52+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "Axopar and BRABUS Marine Unveil Three U.S. Premieres and the Hull of Fame at FLIBS 2026 – Axopar Boats"
   },
   "axopar-news|https://www.axopar.com/media/newsroom/press-releases/axopar-brings-the-complete-38-range-to-flibs-with-two-u-s-premieres": {
@@ -18,21 +18,21 @@
     "title": "Axopar Brings the Complete 38 Range to FLIBS with Two U.S. Premieres – Axopar Boats"
   },
   "beneteau-news|https://www.beneteau.com/newsroom/boating-news": {
-    "content_sha256": "070edc88cb8bd02ac4fbb6ab08160670893d59b8134353426c5aefdb9fa4a4d6",
+    "content_sha256": "b074bcd3d53027847c1e31fbfa6e9a8c2ef54a05eb6ffab2b84f9896ae136c8b",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "Boating news | BENETEAU"
   },
   "fjord-news|https://fjordboats.com/us/news": {
     "content_sha256": "3154fe75b59448314ad6942ffa031b033a7b74550af2aba6eba4d69659d60da2",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "FJORD News | FJORD Boats"
   },
   "fjord-news|https://fjordboats.com/us/news/boat-show-season-2026-a-year-of-new-experiences": {
     "content_sha256": "c5796bee520152915342e0bf02df7ae97fd2d43705595e049b6c1d88a8e44a83",
     "first_seen_at_utc": "2026-11-29T16:22:43+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "Boat Show Season 2026: A Year of New Experiences"
   },
   "fjord-news|https://fjordboats.com/us/news/cannes-2026": {
@@ -66,9 +66,9 @@
     "title": "Time to introduce the New FJORD 440 Sport"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare": {
-    "content_sha256": "3e4573f29a164e4ac2cc69ce1f0f6c3beda2c3ad27a574f08771d382c010d654",
+    "content_sha256": "0c46ec6cd93cb9ca2fc1c68aff9e3d95d3707962bff35a4ed75051ba45eab616",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "Pressmare | Press Mare"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare/2026-11-02/kiboko-4-wins-at-the-2026-iss-awards-93860": {
@@ -258,15 +258,15 @@
     "title": "Pressmare | Wingfoil Racing World Cup: Vaina Picot claims 2026 title, Maddalena Spanu runner-up"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare/2026-12-09/maiora-supernova-50-tommaso-spadolini-on-the-design-94544": {
-    "content_sha256": "101f2216d0c66bde6c7fd28d1532bc06511a520363c52a82ea57588b2f71d5e0",
+    "content_sha256": "62ac890a40e9a9db1f319e63ba4279036e0bb94899e13d01cfbf2c47cc750311",
     "first_seen_at_utc": "2026-12-09T22:34:05+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "Pressmare | Maiora Supernova 50: Tommaso Spadolini on five decks"
   },
   "yamarin-news|https://yamarin.com/en/news": {
     "content_sha256": "a4355126133453abe58a6cb442c809a286441e51b1dc1e2fe5968d4308eb7d16",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-09T22:34:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "News – Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/new-yamarin-aura-lounge-more-space-enjoy-available-order-now": {
@@ -284,7 +284,7 @@
   "yamarin-news|https://yamarin.com/en/news/yamarin-aura-cabin-gathering-international-praise-and-prestigious-award-nominations": {
     "content_sha256": "1e67ea59e043a026c5bdc56bbcf7b17c1d8facd7c3f816ef0510ed28e6d32da6",
     "first_seen_at_utc": "2026-11-20T16:14:16+00:00",
-    "last_seen_at_utc": "2026-12-08T19:37:05+00:00",
+    "last_seen_at_utc": "2026-12-11T00:21:11+00:00",
     "title": "Yamarin Aura Cabin Gathering International Praise and Prestigious Award Nominations | Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/yamarin-brings-its-new-flagship-florida": {

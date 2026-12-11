@@ -9,19 +9,17 @@
 
 ## Кандидаты для редактора
 
-- **P1 / PROPULSION** — [Honda Marine marks 25 years of outboards at its Hosoe plant](https://www.pressmare.it/en/media/press-mare/2026-12-09/honda-marine-hosoe-25-years-of-outboards-94542) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Grand Soleil 60, an offshore cruiser designed for sailors](https://www.pressmare.it/en/media/press-mare/2026-12-09/editorial-headline-grand-soleil-60-offshore-cruiser-designed-94536) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - Maiora Supernova 50: Tommaso Spadolini on five decks](https://www.pressmare.it/en/media/press-mare/2026-12-09/maiora-supernova-50-tommaso-spadolini-on-the-design-94544) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Oceanco completes refit of Indratus, a 72-metre support vessel](https://www.pressmare.it/en/media/press-mare/2026-12-09/oceanco-refit-indratus-72-metre-support-vessel-94491) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [From the pit lane to the shipyard: what yachting can learn from Formula 1](https://www.pressmare.it/en/media/press-mare/2026-12-09/what-yachting-can-learn-from-formula-1-94498) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - Maiora Supernova 50: Tommaso Spadolini on five decks](https://www.pressmare.it/en/media/press-mare/2026-12-09/maiora-supernova-50-tommaso-spadolini-on-the-design-94544) (pressmare-media; CONTENT_CHANGED; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [America’s Cup: Ben Ainslie returns to the helm for Naples 2027](https://www.pressmare.it/en/media/press-mare/2026-12-10/america-cup-ben-ainslie-returns-helm-naples-2027-94563) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Capoforte brings the SX200 San Marco to boot Düsseldorf 2027](https://www.pressmare.it/en/media/press-mare/2026-12-10/capoforte-sx200-san-marco-at-boot-dusseldorf-2027-94560) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
 - PREMIERE: 0
-- PROPULSION: 1
+- PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
-- NEEDS_REVIEW: 4
+- NEEDS_REVIEW: 3
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
