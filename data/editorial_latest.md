@@ -9,11 +9,8 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [Azimut-Benetti tops the Global Order Book for the 27th year](https://www.pressmare.it/en/media/press-mare/2026-12-11/azimut-benetti-global-order-book-2027-27th-year-on-top-94598) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Global Order Book 2027: fewer, bigger yachts, fewer yards](https://www.pressmare.it/en/media/press-mare/2026-12-11/global-order-book-2027-fewer-bigger-yachts-fewer-yards-94589) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Gulf Craft adopts ZainTECH agentic AI to cost semi-custom yachts](https://www.pressmare.it/en/media/press-mare/2026-12-11/gulf-craft-agentic-ai-yacht-costing-with-zaintech-94604) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Brian Athmer to succeed Keith Yunger at the helm of Sea Ray](https://www.pressmare.it/en/media/press-mare/2026-12-11/sea-ray-brian-athmer-named-new-president-94606) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - We never give up: Ganga Bruni’s view](https://www.pressmare.it/en/media/press-mare/2026-12-11/we-never-give-up-ganga-brunis-view-94601) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [PressMare on 5 December](https://pressmare.it/en/media/press-mare/2026-12-05/bavaria-yachts-wages-unpaid-underway-defence-industry-94514) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - Bavaria Yachtbau staff still unpaid after union meeting](https://www.pressmare.it/en/media/press-mare/2026-12-12/bavaria-yachtbau-unpaid-wages-and-insolvency-risk-94617) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
@@ -21,7 +18,7 @@
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
-- NEEDS_REVIEW: 5
+- NEEDS_REVIEW: 2
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
