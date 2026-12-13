@@ -9,8 +9,8 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [PressMare on 5 December](https://pressmare.it/en/media/press-mare/2026-12-05/bavaria-yachts-wages-unpaid-underway-defence-industry-94514) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - Bavaria Yachtbau staff still unpaid after union meeting](https://www.pressmare.it/en/media/press-mare/2026-12-12/bavaria-yachtbau-unpaid-wages-and-insolvency-risk-94617) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - Brian Athmer to succeed Keith Yunger at the helm of Sea Ray](https://www.pressmare.it/en/media/press-mare/2026-12-11/sea-ray-brian-athmer-named-new-president-94606) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Farewell to Cino Ricci, the man who made Italy fall in love with sailing](https://www.pressmare.it/en/media/press-mare/2026-12-13/farewell-to-cino-ricci-man-who-made-italy-love-with-sailing-94628) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
