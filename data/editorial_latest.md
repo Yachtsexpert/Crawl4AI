@@ -9,11 +9,12 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - Bavaria Yachtbau files for insolvency after investor talks collapse](https://www.pressmare.it/en/media/press-mare/2026-12-18/bavaria-yachtbau-files-for-insolvency-94784) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **P1 / PREMIERE** — [Axopar Brings the Complete 38 Range to FLIBS with Two U.S. Premieres – Axopar Boats](https://www.axopar.com/media/newsroom/press-releases/axopar-brings-the-complete-38-range-to-flibs-with-two-u-s-premieres) (axopar-news; CONTENT_CHANGED; PAGE_TITLE; scope=REGIONAL_US_CLAIM_IN_TITLE; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - Bavaria Yachtbau files for insolvency after investor talks collapse](https://www.pressmare.it/en/media/press-mare/2026-12-18/bavaria-yachtbau-files-for-insolvency-94784) (pressmare-media; CONTENT_CHANGED; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
-- PREMIERE: 0
+- PREMIERE: 1
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
