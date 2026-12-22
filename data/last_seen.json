@@ -2,13 +2,13 @@
   "axopar-news|https://www.axopar.com/media/newsroom": {
     "content_sha256": "830bb4cf86ac9e6571a6369dcf275139f30d3b3ec07683c8f0d6f691d9e9713f",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-21T16:57:11+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "Newsroom – Axopar Boats"
   },
   "axopar-news|https://www.axopar.com/media/newsroom/press-releases/axopar-and-brabus-marine-unveil-three-u-s-premieres-and-the-hull-of-fame-at-flibs-2026": {
-    "content_sha256": "eaa7a76e38ce2448fe604c9cce643e9197847bb77a1072f8e7dd4fc763204ca4",
+    "content_sha256": "1dbe799f28021d1bb84a73fbef6501c1e9258d56d03aca7a69d9f179886007e2",
     "first_seen_at_utc": "2026-11-05T15:36:52+00:00",
-    "last_seen_at_utc": "2026-12-19T13:23:10+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "Axopar and BRABUS Marine Unveil Three U.S. Premieres and the Hull of Fame at FLIBS 2026 – Axopar Boats"
   },
   "axopar-news|https://www.axopar.com/media/newsroom/press-releases/axopar-brings-the-complete-38-range-to-flibs-with-two-u-s-premieres": {
@@ -20,13 +20,13 @@
   "beneteau-news|https://www.beneteau.com/newsroom/boating-news": {
     "content_sha256": "b074bcd3d53027847c1e31fbfa6e9a8c2ef54a05eb6ffab2b84f9896ae136c8b",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-21T16:57:11+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "Boating news | BENETEAU"
   },
   "fjord-news|https://fjordboats.com/us/news": {
     "content_sha256": "6106ead0de6aba326c0a7c731504f70954e395164566e57d0a2e1fd5bcd4e039",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-21T16:57:11+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "FJORD News | FJORD Boats"
   },
   "fjord-news|https://fjordboats.com/us/news/boat-show-season-2026-a-year-of-new-experiences": {
@@ -62,13 +62,13 @@
   "fjord-news|https://fjordboats.com/us/news/time-to-introduce-the-new-fjord-440-sport": {
     "content_sha256": "3c9dc195769529964b12b14ca1971d0883cee05ba7f240d9836aaf2a2ce07040",
     "first_seen_at_utc": "2026-11-05T15:36:52+00:00",
-    "last_seen_at_utc": "2026-12-20T13:31:39+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "Time to introduce the New FJORD 440 Sport"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare": {
-    "content_sha256": "c39c8fd3e2f8067031c38efe62d8cfc8f3fc14690c8daf2c39bf8aa9e6d37366",
+    "content_sha256": "15b9a51d1eb1327908601943c55b5c991996ccd9825dfc8343118e070e60e793",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-21T16:57:11+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "Press Mare: latest news and press releases | Pressmare"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare/2026-11-02/kiboko-4-wins-at-the-2026-iss-awards-93860": {
@@ -323,10 +323,16 @@
     "last_seen_at_utc": "2026-12-21T16:57:11+00:00",
     "title": "Pressmare | Wider sells another WiderCat 92 to EMEA owners"
   },
+  "pressmare-media|https://www.pressmare.it/en/media/press-mare/2026-12-22/bavaria-yachtbau-insolvency-brand-and-yard-sale-94819": {
+    "content_sha256": "04bccf19604471fbcc26f4ebe55cd9a0252a57cbad62a581a03b433666e3d472",
+    "first_seen_at_utc": "2026-12-22T15:06:18+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
+    "title": "Pressmare | Bavaria brand and Giebelstadt yard are up for sale"
+  },
   "yamarin-news|https://yamarin.com/en/news": {
     "content_sha256": "a4355126133453abe58a6cb442c809a286441e51b1dc1e2fe5968d4308eb7d16",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-21T16:57:11+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "News – Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/new-yamarin-aura-lounge-more-space-enjoy-available-order-now": {
@@ -344,7 +350,7 @@
   "yamarin-news|https://yamarin.com/en/news/yamarin-aura-cabin-gathering-international-praise-and-prestigious-award-nominations": {
     "content_sha256": "1e67ea59e043a026c5bdc56bbcf7b17c1d8facd7c3f816ef0510ed28e6d32da6",
     "first_seen_at_utc": "2026-11-20T16:14:16+00:00",
-    "last_seen_at_utc": "2026-12-19T13:23:10+00:00",
+    "last_seen_at_utc": "2026-12-22T15:06:18+00:00",
     "title": "Yamarin Aura Cabin Gathering International Praise and Prestigious Award Nominations | Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/yamarin-brings-its-new-flagship-florida": {
