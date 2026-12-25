@@ -9,7 +9,7 @@
 
 ## Кандидаты для редактора
 
-Новых кандидатных публикаций в этом запуске не обнаружено (это не доказывает отсутствие новостей).
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - PressMare gets a makeover: our Christmas gift to readers](https://www.pressmare.it/en/media/press-mare/2026-12-23/pressmare-gets-makeover-our-christmas-gift-readers-94831) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
@@ -17,7 +17,7 @@
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
-- NEEDS_REVIEW: 0
+- NEEDS_REVIEW: 1
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
