@@ -9,7 +9,7 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - PressMare gets a makeover: our Christmas gift to readers](https://www.pressmare.it/en/media/press-mare/2026-12-23/pressmare-gets-makeover-our-christmas-gift-readers-94831) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Sydney Hobart: light-air start, former 100ft Comanche leads](https://www.pressmare.it/en/media/press-mare/2026-12-26/sydney-hobart-light-air-start-former-100ft-comanche-leads-94860) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
