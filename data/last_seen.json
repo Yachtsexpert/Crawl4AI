@@ -1,8 +1,8 @@
 {
   "axopar-news|https://www.axopar.com/media/newsroom": {
-    "content_sha256": "830bb4cf86ac9e6571a6369dcf275139f30d3b3ec07683c8f0d6f691d9e9713f",
+    "content_sha256": "be201e04da316d57a3cdf82f950ff328de50581a336b44ea49294d31ee7473dd",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-26T14:16:32+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
     "title": "Newsroom – Axopar Boats"
   },
   "axopar-news|https://www.axopar.com/media/newsroom/press-releases/axopar-and-brabus-marine-unveil-three-u-s-premieres-and-the-hull-of-fame-at-flibs-2026": {
@@ -18,15 +18,15 @@
     "title": "Axopar Brings the Complete 38 Range to FLIBS with Two U.S. Premieres – Axopar Boats"
   },
   "beneteau-news|https://www.beneteau.com/newsroom/boating-news": {
-    "content_sha256": "b074bcd3d53027847c1e31fbfa6e9a8c2ef54a05eb6ffab2b84f9896ae136c8b",
+    "content_sha256": "ad5abfdd51c51d537c52bcf8f0e2b2f33c16bcb4aaac0208848ed5bd014a7ae2",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-26T14:16:32+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
     "title": "Boating news | BENETEAU"
   },
   "fjord-news|https://fjordboats.com/us/news": {
     "content_sha256": "3154fe75b59448314ad6942ffa031b033a7b74550af2aba6eba4d69659d60da2",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-26T14:16:32+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
     "title": "FJORD News | FJORD Boats"
   },
   "fjord-news|https://fjordboats.com/us/news/boat-show-season-2026-a-year-of-new-experiences": {
@@ -50,7 +50,7 @@
   "fjord-news|https://fjordboats.com/us/news/fjord-at-genoa-boat-show-2026": {
     "content_sha256": "c9c1aa29c5ea01d00c27cda52313cf3968949ba63994c859fd02e986761a8e8e",
     "first_seen_at_utc": "2026-11-13T15:29:38+00:00",
-    "last_seen_at_utc": "2026-12-19T13:23:10+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
     "title": "FJORD at Genoa Boat Show 2026"
   },
   "fjord-news|https://fjordboats.com/us/news/hanseyachts-ag-appoints-new-fjord-dealer-in-turkey": {
@@ -66,9 +66,9 @@
     "title": "Time to introduce the New FJORD 440 Sport"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare": {
-    "content_sha256": "fb98be2c219046a2f5d1e5c32f01bb14f212cebe6efab0d77f1f450465868d36",
+    "content_sha256": "9bb117a0cb886b46c26c8b15b0141cb3635b3d7328f0dbbb0be13f67004b911b",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-26T14:16:32+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
     "title": "Press Mare: latest news and press releases | Pressmare"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare/2026-11-02/kiboko-4-wins-at-the-2026-iss-awards-93860": {
@@ -341,10 +341,16 @@
     "last_seen_at_utc": "2026-12-24T14:55:31+00:00",
     "title": "Pressmare | Workboat orders lift Tuccoli Marine sales by 28% in 2026, with production booked to summer"
   },
+  "pressmare-media|https://www.pressmare.it/en/media/press-mare/2026-12-26/sydney-hobart-light-air-start-former-100ft-comanche-leads-94860": {
+    "content_sha256": "4937eb60a1ab586c75ae669e7e6776133fed9759337d838fe3001fe378bb4c28",
+    "first_seen_at_utc": "2026-12-27T14:40:53+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
+    "title": "Pressmare | Sydney Hobart: light-air start, former 100ft Comanche leads"
+  },
   "yamarin-news|https://yamarin.com/en/news": {
     "content_sha256": "a4355126133453abe58a6cb442c809a286441e51b1dc1e2fe5968d4308eb7d16",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-26T14:16:32+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
     "title": "News – Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/new-yamarin-aura-lounge-more-space-enjoy-available-order-now": {
@@ -362,7 +368,7 @@
   "yamarin-news|https://yamarin.com/en/news/yamarin-aura-cabin-gathering-international-praise-and-prestigious-award-nominations": {
     "content_sha256": "1e67ea59e043a026c5bdc56bbcf7b17c1d8facd7c3f816ef0510ed28e6d32da6",
     "first_seen_at_utc": "2026-11-20T16:14:16+00:00",
-    "last_seen_at_utc": "2026-12-24T14:55:31+00:00",
+    "last_seen_at_utc": "2026-12-27T14:40:53+00:00",
     "title": "Yamarin Aura Cabin Gathering International Praise and Prestigious Award Nominations | Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/yamarin-brings-its-new-flagship-florida": {
