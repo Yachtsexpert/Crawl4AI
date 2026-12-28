@@ -9,7 +9,8 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - Sydney Hobart: light-air start, former 100ft Comanche leads](https://www.pressmare.it/en/media/press-mare/2026-12-26/sydney-hobart-light-air-start-former-100ft-comanche-leads-94860) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - ICOMIA: sixty years of common rules and open challenges](https://www.pressmare.it/en/media/press-mare/2026-12-28/icomia-at-60-boating-standards-and-sustainability-94871) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Rolex Sydney Hobart: Tribeca Loyal takes Line Honours](https://www.pressmare.it/en/media/press-mare/2026-12-28/rolex-sydney-hobart-tribeca-loyal-takes-line-honours-94874) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
@@ -17,7 +18,7 @@
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
-- NEEDS_REVIEW: 1
+- NEEDS_REVIEW: 2
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
