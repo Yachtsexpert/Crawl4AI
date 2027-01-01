@@ -9,8 +9,8 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - A year at sea, seen through the Odyssey](https://www.pressmare.it/en/media/press-mare/2026-12-31/a-year-at-sea-seen-through-the-odyssey-94903) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Luna Rossa rounds off the year as Max Sirena gives crew selection a few more weeks](https://www.pressmare.it/en/media/press-mare/2026-12-31/luna-rossa-rounds-year-max-sirena-selection-few-more-weeks-94905) (pressmare-media; LINK_DISCOVERED; LINK_ANCHOR; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [2026 Recap with Hanse Yachts AG](https://fjordboats.com/us/news/2026-recap-with-hanse-yachts-ag) (fjord-news; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - Francesco Paszkowski: in creative work, it takes heart](https://www.pressmare.it/en/media/press-mare/2026-12-31/francesco-paszkowski-interview-on-yacht-design-94557) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
