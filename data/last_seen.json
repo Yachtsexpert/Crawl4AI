@@ -2,7 +2,7 @@
   "axopar-news|https://www.axopar.com/media/newsroom": {
     "content_sha256": "aa3fb4836e4641586f179176baa4fa9f031cd9fdcbf18b2699ea0997bf289362",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2027-01-01T15:54:11+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "Newsroom – Axopar Boats"
   },
   "axopar-news|https://www.axopar.com/media/newsroom/press-releases/axopar-and-brabus-marine-unveil-three-u-s-premieres-and-the-hull-of-fame-at-flibs-2026": {
@@ -14,25 +14,25 @@
   "axopar-news|https://www.axopar.com/media/newsroom/press-releases/axopar-brings-the-complete-38-range-to-flibs-with-two-u-s-premieres": {
     "content_sha256": "b50e60c099000fb830a1992b1e370e3761c285aa8ee8de3e3bbb2661d2d3a19c",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2026-12-30T15:18:11+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "Axopar Brings the Complete 38 Range to FLIBS with Two U.S. Premieres – Axopar Boats"
   },
   "beneteau-news|https://www.beneteau.com/newsroom/boating-news": {
-    "content_sha256": "070edc88cb8bd02ac4fbb6ab08160670893d59b8134353426c5aefdb9fa4a4d6",
+    "content_sha256": "b074bcd3d53027847c1e31fbfa6e9a8c2ef54a05eb6ffab2b84f9896ae136c8b",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2027-01-01T15:54:11+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "Boating news | BENETEAU"
   },
   "fjord-news|https://fjordboats.com/us/news": {
     "content_sha256": "bd9ae5268d5d91e22532c7d54fb7365ca395429cac629064a5e6fd0e65a759d0",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2027-01-01T15:54:11+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "FJORD News | FJORD Boats"
   },
   "fjord-news|https://fjordboats.com/us/news/2026-recap-with-hanse-yachts-ag": {
     "content_sha256": "4325369ea51f751aba5fb558c7f6246247e13a37edcd4dca0f918e750493bf7d",
     "first_seen_at_utc": "2027-01-01T15:54:11+00:00",
-    "last_seen_at_utc": "2027-01-01T15:54:11+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "2026 Recap with Hanse Yachts AG"
   },
   "fjord-news|https://fjordboats.com/us/news/boat-show-season-2026-a-year-of-new-experiences": {
@@ -72,9 +72,9 @@
     "title": "Time to introduce the New FJORD 440 Sport"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare": {
-    "content_sha256": "a2cbefc7bcf2cb840abdaf8e8602314e9c0f0229a99b54823986b7c5876e17f9",
+    "content_sha256": "1f6a37580c3e922ee76ef78ff66143916159014846e65c0c54eabec2f81e2d8f",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2027-01-01T15:54:11+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "Press Mare: latest news and press releases | Pressmare"
   },
   "pressmare-media|https://www.pressmare.it/en/media/press-mare/2026-11-02/kiboko-4-wins-at-the-2026-iss-awards-93860": {
@@ -383,10 +383,16 @@
     "last_seen_at_utc": "2027-01-01T15:54:11+00:00",
     "title": "Pressmare | Francesco Paszkowski: in creative work, it takes heart"
   },
+  "pressmare-media|https://www.pressmare.it/en/media/press-mare/2027-01-02/southern-cross-cup-returns-in-2028-with-two-boat-teams-94913": {
+    "content_sha256": "4826df606b4707f1c3a363c9f184c1822728c22a11dcae57471cf2c68323edb3",
+    "first_seen_at_utc": "2027-01-02T14:39:14+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
+    "title": "Pressmare | Southern Cross Cup returns in 2028 with two-boat teams to race the Sydney Hobart"
+  },
   "yamarin-news|https://yamarin.com/en/news": {
     "content_sha256": "a4355126133453abe58a6cb442c809a286441e51b1dc1e2fe5968d4308eb7d16",
     "first_seen_at_utc": "2026-11-04T06:07:32+00:00",
-    "last_seen_at_utc": "2027-01-01T15:54:11+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "News – Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/new-yamarin-aura-lounge-more-space-enjoy-available-order-now": {
@@ -404,7 +410,7 @@
   "yamarin-news|https://yamarin.com/en/news/yamarin-aura-cabin-gathering-international-praise-and-prestigious-award-nominations": {
     "content_sha256": "1e67ea59e043a026c5bdc56bbcf7b17c1d8facd7c3f816ef0510ed28e6d32da6",
     "first_seen_at_utc": "2026-11-20T16:14:16+00:00",
-    "last_seen_at_utc": "2026-12-31T15:27:38+00:00",
+    "last_seen_at_utc": "2027-01-02T14:39:14+00:00",
     "title": "Yamarin Aura Cabin Gathering International Praise and Prestigious Award Nominations | Yamarin Powerboats"
   },
   "yamarin-news|https://yamarin.com/en/news/yamarin-brings-its-new-flagship-florida": {

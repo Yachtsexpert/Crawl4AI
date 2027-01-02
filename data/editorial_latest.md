@@ -9,8 +9,7 @@
 
 ## Кандидаты для редактора
 
-- **REVIEW / NEEDS_REVIEW** — [2026 Recap with Hanse Yachts AG](https://fjordboats.com/us/news/2026-recap-with-hanse-yachts-ag) (fjord-news; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
-- **REVIEW / NEEDS_REVIEW** — [Pressmare - Francesco Paszkowski: in creative work, it takes heart](https://www.pressmare.it/en/media/press-mare/2026-12-31/francesco-paszkowski-interview-on-yacht-design-94557) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
+- **REVIEW / NEEDS_REVIEW** — [Pressmare - Southern Cross Cup returns in 2028 with two-boat teams to race the Sydney Hobart](https://www.pressmare.it/en/media/press-mare/2027-01-02/southern-cross-cup-returns-in-2028-with-two-boat-teams-94913) (pressmare-media; NEW_PAGE; PAGE_TITLE; scope=NOT_DETERMINED; **требует проверки**)
 
 ## Сводка категорий
 
@@ -18,7 +17,7 @@
 - PROPULSION: 0
 - TECHNICAL_UPDATE: 0
 - CORPORATE: 0
-- NEEDS_REVIEW: 2
+- NEEDS_REVIEW: 1
 
 Ни цена, ни моторизация, ни премьера, ни доступность модели не подтверждены автоматической классификацией.
 Редактор обязан открыть первоисточник и проверить дату, модель, рынок дебюта и технические подробности перед публикацией.
